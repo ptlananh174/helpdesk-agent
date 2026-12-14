@@ -26,3 +26,5 @@ python -m unittest -v
 Agent chạy ngoại tuyến sau khi cài Pydantic. Bộ phân loại dùng từ khóa tiếng Việt và biểu thức chính quy, không cần API key. Mỗi lần chạy xử lý một yêu cầu. Hãy nhập lại cả câu kèm thông tin còn thiếu khi được hỏi.
 
 Theo mô hình s1_03, mỗi bước chọn gọi công cụ hoặc trả lời dựa trên kết quả đã nhận. Theo s1_04, vòng lặp giới hạn 8 bước kể cả bước trả lời và chặn lần thứ ba khi tên công cụ và tham số trùng nhau trong cùng lượt chạy. Test dùng bộ lập kế hoạch giả để mô phỏng lỗi lặp.
+
+Chạy lại ba câu mẫu bằng `python demo.py > runs/buoi1.txt`. Các số điện thoại trong ví dụ là dữ liệu giả.

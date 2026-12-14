@@ -1,0 +1,14 @@
+Câu 1: Đơn DH101 của mình đến đâu rồi? SĐT 0900000001
+Ý định: order
+Bước 1 · track_order → Đơn DH101 đang giao.
+Bước 2 · Trả lời: Đơn DH101 đang giao.
+
+Câu 2: Sổ Mây SM01 còn hàng không?
+Ý định: stock
+Bước 1 · check_stock → Sổ Mây (SM01) còn 12 sản phẩm.
+Bước 2 · Trả lời: Sổ Mây (SM01) còn 12 sản phẩm.
+
+Câu 3: Kiểm tra giúp mình đơn DH102 với.
+Ý định: order
+Bước 1 · Trả lời: Bạn gửi mã đơn và số điện thoại đặt hàng để mình kiểm tra nhé.
+
